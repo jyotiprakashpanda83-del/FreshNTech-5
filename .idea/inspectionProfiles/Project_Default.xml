@@ -1,0 +1,66 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="asgiref" />
+          <option value="boto3" />
+          <option value="botocore" />
+          <option value="Django" />
+          <option value="dj-database-url" />
+          <option value="django-auto-logout" />
+          <option value="django-ckeditor-5" />
+          <option value="django-crispy-forms" />
+          <option value="django-dotenv" />
+          <option value="django-environ" />
+          <option value="django-recaptcha" />
+          <option value="django-filter" />
+          <option value="django-formset-js-improved" />
+          <option value="django-jazzmin" />
+          <option value="django-jquery-js" />
+          <option value="django-js-asset" />
+          <option value="django-mailgun-provider" />
+          <option value="django-plaintext-password" />
+          <option value="django-rest-auth" />
+          <option value="django-rest-framework" />
+          <option value="django-social-share" />
+          <option value="django-static-fontawesome" />
+          <option value="django-storages" />
+          <option value="django-taggit" />
+          <option value="django-import-export" />
+          <option value="django-templated-mail" />
+          <option value="django-tinymce" />
+          <option value="django-widget-tweaks" />
+          <option value="djangorestframework" />
+          <option value="djangorestframework-simplejwt" />
+          <option value="djoser" />
+          <option value="Pillow" />
+          <option value="python-decouple" />
+          <option value="rjsmin" />
+          <option value="s3transfer" />
+          <option value="validate-email" />
+          <option value="whitenoise" />
+          <option value="shortuuid" />
+          <option value="django-mathfilters" />
+          <option value="django-admin-sortable2" />
+          <option value="stripe" />
+          <option value="paypal-payouts-sdk" />
+          <option value="paypalhttp" />
+          <option value="django-paypal" />
+          <option value="django-anymail" />
+          <option value="geoip2" />
+          <option value="requests" />
+          <option value="django-user-agents" />
+          <option value="gunicorn" />
+          <option value="channels" />
+          <option value="daphne" />
+          <option value="django-heroku" />
+          <option value="crispy-bootstrap5" />
+          <option value="pandas" />
+          <option value="redis" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
